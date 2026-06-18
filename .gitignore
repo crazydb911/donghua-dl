@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+dist/
+build/
+*.json
+!examples/*.json
+state.json

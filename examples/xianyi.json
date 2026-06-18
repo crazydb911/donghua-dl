@@ -1,0 +1,19 @@
+{
+  "title": "仙逆",
+  "target_dir": "/volume2/下載區/動畫/仙逆",
+  "filename_fmt": "仙逆_Ep{ep:03d}.mp4",
+  "parallel": 3,
+  "max_retries": 3,
+  "min_interval": 2,
+  "max_interval": 8,
+  "providers": [
+    {
+      "name": "nyaa",
+      "query": "仙逆 GM-Team"
+    },
+    {
+      "name": "luciferdonghua",
+      "anime_url": "https://luciferdonghua.in/anime/renegade-immortal-xian-ni/"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "donghua-dl"
+version = "1.0.0"
+description = "華語動漫批次下載器 — Provider plugin 架構，支援 BT + Web 多來源"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+classifiers = [
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Multimedia :: Video",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+donghua-dl = "donghua_dl.cli:main"
+
+[project.optional-dependencies]
+web = ["curl_cffi", "yt-dlp"]
+torrent = ["aria2"]  # system package, not pip
+
+[tool.setuptools.packages.find]
+where = ["."]
